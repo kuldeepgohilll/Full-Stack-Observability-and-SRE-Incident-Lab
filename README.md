@@ -81,7 +81,19 @@ tests/          pytest suite
 tools/          gen_dashboards.py (dashboards-as-code)
 docs/           architecture, API, SLOs, runbook, chaos plan, postmortem, presentation, reflections
 ```
+## Project Screenshots
 
+### Grafana Dashboard
+![Grafana Dashboard](SRE/grafana-dashboard.png)
+
+### Prometheus Targets
+![Prometheus Targets](SRE/prometheus-targets.png)
+
+### Kubernetes Pods
+![Kubernetes Pods](SRE/kubernetes-pods.png)
+
+### Alertmanager
+![Alertmanager](SRE/alertmanager.png)
 ## Design decisions (short)
 * **One OTel Collector** between apps and backends: apps only know OTLP; swapping a backend is a collector-config change.
 * **Custom RED metrics** (`app_requests_total`, `app_request_duration_seconds`) with an explicit **0.3 s bucket**, so the latency SLI is exact, not interpolated.
